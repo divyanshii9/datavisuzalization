@@ -176,5 +176,7 @@ def update_graph(nights, price_range):
 # 5. RUN APP
 # ------------------------
 
+server = app.server
+
 if __name__ == "__main__":
     app.run(debug=True, port=8006)
